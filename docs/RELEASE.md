@@ -24,3 +24,7 @@ Bildbrief, genaue Prompts, Originale und Exporte: [ART.md](ART.md). Echte Browse
 ## Veröffentlichung
 
 Repository `marioobst/obstland`, Branch `main`, Build `npm run check`, Deployment `npx wrangler@4.169.0 deploy`, ausschließlich Cloudflare Workers. Vorschau-Zweig-Builds ausschalten. Spiel intern über `OBSTLAND` mit dem obst-party-Worker verbinden. Der tatsächliche automatische Build und die öffentliche Spieladresse werden nach dem Einrichten bis zum Ergebnis geprüft.
+
+### Erfolgreiche Veröffentlichung
+
+Das eigene öffentliche GitHub-Repository wurde vollständig übertragen und Datei für Datei mit der lokal geprüften Fassung verglichen. Der erste Workers-Build war erfolgreich (Version `01e40e50`). Vorschau-Zweig-Builds sind ausgeschaltet; produktive Worker-URL und Versionsvorschauen wurden im Dashboard als deaktiviert zurückgelesen. Der Portal-Pull-Request [#3](https://github.com/marioobst/obst-party/pull/3) wurde nach erfolgreichen abschließenden Prüfungen übernommen. Der automatische Produktions-Build des Portals war „Bereit“ (Version `220bbf5b`). Auf https://obst.party/obstland wurde tatsächlich gestartet und eine gültige Kombination gespielt: neun Züge übrig, 143 Punkte, richtiger öffentlicher Canonical, keine Konsolenfehler oder Warnungen. Die Portal-Karte und ihr 1200 Pixel breites Titelbild wurden öffentlich geladen. Dieser Nachweis-Commit prüft zusätzlich die automatische Folge-Veröffentlichung aus GitHub.
