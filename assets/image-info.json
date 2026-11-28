@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-11-28",
+  "tool": "integrated image_gen",
+  "referenceImages": [],
+  "assets": [
+    {
+      "file": "cover.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 465935,
+      "description": "Original orchard village cover with OBSTLAND title",
+      "original": "exec-94052113-e327-4ffe-b6db-99507d6e81c0.png"
+    },
+    {
+      "file": "landscape.jpg",
+      "width": 1672,
+      "height": 941,
+      "bytes": 414459,
+      "description": "Original text-free orchard valley background",
+      "original": "exec-c2b13c54-a315-4934-9381-69538a5a99e2.png"
+    }
+  ],
+  "prompts": "../docs/ART.md",
+  "isGameplayScreenshot": false,
+  "mario-garden.webp": {
+    "width": 1536,
+    "height": 1024,
+    "type": "image/webp"
+  },
+  "aik-garden.webp": {
+    "width": 1536,
+    "height": 1024,
+    "type": "image/webp"
+  },
+  "together-garden.webp": {
+    "width": 1536,
+    "height": 1024,
+    "type": "image/webp"
+  },
+  "versus-garden.webp": {
+    "width": 1536,
+    "height": 1024,
+    "type": "image/webp"
+  },
+  "cover.jpg": {
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "landscape.jpg": {
+    "width": 1672,
+    "height": 941,
+    "type": "image/jpeg"
+  }
+}
